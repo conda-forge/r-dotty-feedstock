@@ -3,7 +3,7 @@
 
 package:
   name: r-dotty
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8e9982ed4c2abd0dd2567ad9b2bd49e2790c2ae0ce731c4d0e593c03436581f0
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
